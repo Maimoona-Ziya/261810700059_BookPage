@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PageNest | Sample Bookstore Page</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    footer {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="site-header">
+    <h1>PageNest</h1>
+    <p>Your imaginary corner for good books.</p>
+  </header>
+
+  <main>
+
+    <h2>About the Store</h2>
+    <p>
+      <strong>Free delivery on your 1<sup>st</sup> order.</strong>
+      A good book is <em>always</em> a good friend.
+      <i>Pustak hi sachcha mitra hai</i>.
+    </p>
+    <p><em>This is a practice page and <strong>does not sell real books</strong></em></p>
+
+    <h2>Featured Books</h2>
+
+    <div class="book-card">
+      <h3><i class="fa-solid fa-book"></i> The Little Coder</h3>
+      <p>A friendly first book on coding. Price: <b>₹ 199</b></p>
+    </div>
+
+    <div class="book-card">
+      <h3><i class="fa-solid fa-book"></i> Chemistry Made Easy</h3>
+      <p>Simple notes from H<sub>2</sub>SO<sub>4</sub> to salts. Price: <b>₹ 249</b></p>
+    </div>
+
+    <div class="book-card">
+      <h3 style="color: darkred;"><i class="fa-solid fa-book"></i> Maths Magic</h3>
+      <p>Fun tricks like x<sup>3</sup> + y<sup>3</sup>. Price: <b>₹ 179</b></p>
+    </div>
+
+    <h2>Contact</h2>
+    <ul>
+      <li><i class="fa-solid fa-envelope"></i> books@example.com</li>
+      <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+      <li><i class="fa-solid fa-location-dot"></i> Shop No. 0</li>
+    </ul>
+
+    <div class="buttons">
+      <button type="button"><i class="fa-solid fa-book-open"></i> Browse Books</button>
+      <button type="button"><i class="fa-solid fa-tag"></i> View Offers</button>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© PageNest — practice page by Maimoona</p>
+  </footer>
+
+</body>
+</html>
+<!-- Task 7: The inline style wins because inline CSS has higher specificity than the h3 rule in style.css. -->
+<!-- Task 8: The padding change disappeared after refresh because DevTools only changes the page in the browser, not the style.css file. -->
